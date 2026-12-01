@@ -1,7 +1,7 @@
 ![VoltMap India Live EV Charger Map & HUD](./voltmap-banner.svg)
 
 [![Latest APK](https://img.shields.io/github/v/release/microponky-lgtm/VoltMap?style=for-the-badge&color=22c55e&label=Latest%20APK)](https://github.com/microponky-lgtm/VoltMap/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/microponky-lgtm/VoltMap/total?style=for-the-badge&color=38bdf8&label=Downloads)](https://github.com/microponky-lgtm/VoltMap/releases)
+[![Downloads](https://img.shields.io/github/downloads/microponky-lgtm/VoltMap/latest/total?style=for-the-badge&color=38bdf8&label=Downloads)](https://github.com/microponky-lgtm/VoltMap/releases)
 [![Live Web App](https://img.shields.io/badge/Web%20App-Live%20Now-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://voltmap-9lt.pages.dev)
 ![Android 8+](https://img.shields.io/badge/Android-8.0%2B-1e293b?style=for-the-badge&logo=android&logoColor=4ade80)
 
