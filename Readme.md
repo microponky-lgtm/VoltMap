@@ -1,9 +1,13 @@
-[./VoltmapBanner.svg]
+<p align="center">
+  <img src="./Voltmap%20Banner.svg" alt="VoltMap India EV Charger Map &amp; HUD" width="100%" />
+</p>
 
-[[https://img.shields.io/github/v/release/microponky-lgtm/VoltMap?style=for-the-badge&color=22c55e&label=Latest%20APK]](https://github.com/microponky-lgtm/VoltMap/releases/latest)
-[[https://img.shields.io/github/downloads/microponky-lgtm/VoltMap/total?style=for-the-badge&color=38bdf8&label=Downloads]](https://github.com/microponky-lgtm/VoltMap/releases)
-[[https://img.shields.io/badge/Web%20App-Open%20Now-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white]](https://voltmap-9lt.pages.dev)
-[https://img.shields.io/badge/Android-8.0%2B-1e293b?style=for-the-badge&logo=android&logoColor=4ade80]
+<p>
+  <a href="https://github.com/microponky-lgtm/VoltMap/releases/latest"><img src="https://img.shields.io/github/v/release/microponky-lgtm/VoltMap?style=for-the-badge&color=22c55e&label=Latest%20APK" alt="Latest APK" /></a>
+  <a href="https://github.com/microponky-lgtm/VoltMap/releases"><img src="https://img.shields.io/github/downloads/microponky-lgtm/VoltMap/total?style=for-the-badge&color=38bdf8&label=Downloads" alt="Downloads" /></a>
+  <a href="https://voltmap-9lt.pages.dev"><img src="https://img.shields.io/badge/Web%20App-Open%20Now-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web App" /></a>
+  <img src="https://img.shields.io/badge/Android-8.0%2B-1e293b?style=for-the-badge&logo=android&logoColor=4ade80" alt="Android 8+" />
+</p>
 
 ### Quick Links
 
