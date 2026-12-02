@@ -1,14 +1,14 @@
+[./VoltmapBanner.svg]
 
-
-[Latest APK](https://www.google.com/search?q=https://github.com/microponky-lgtm/VoltMap/releases/latest)
-[Downloads](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fmicroponky-lgtm%2FVoltMap%2Freleases)
-[Web App](https://www.google.com/search?q=https://voltmap-9lt.pages.dev)
-
+[[https://img.shields.io/github/v/release/microponky-lgtm/VoltMap?style=for-the-badge&color=22c55e&label=Latest%20APK]](https://github.com/microponky-lgtm/VoltMap/releases/latest)
+[[https://img.shields.io/github/downloads/microponky-lgtm/VoltMap/total?style=for-the-badge&color=38bdf8&label=Downloads]](https://github.com/microponky-lgtm/VoltMap/releases)
+[[https://img.shields.io/badge/Web%20App-Open%20Now-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white]](https://voltmap-9lt.pages.dev)
+[https://img.shields.io/badge/Android-8.0%2B-1e293b?style=for-the-badge&logo=android&logoColor=4ade80]
 
 ### Quick Links
 
-- **[⬇ Download Latest VoltMap APK (Android)](https://www.google.com/search?q=https://github.com/microponky-lgtm/VoltMap/releases/latest)**
-- **[🌐 Open Web App (voltmap-9lt.pages.dev)](https://www.google.com/search?q=https://voltmap-9lt.pages.dev)** *(works on Android, iOS & Desktop)*
+- **[⬇ Download Latest VoltMap APK (Android)](https://github.com/microponky-lgtm/VoltMap/releases/latest)**
+- **[🌐 Open Web App (`voltmap-9lt.pages.dev`)](https://voltmap-9lt.pages.dev)** *(works on Android, iOS & Desktop)*
 
 ---
 
@@ -29,7 +29,7 @@
 
 ### Quick Install (Android)
 
-1. **Download the APK:** Tap **[Download Latest VoltMap APK](https://www.google.com/search?q=https://github.com/microponky-lgtm/VoltMap/releases/latest)** and grab `VoltMap-v*.apk`.
+1. **Download the APK:** Tap **[Download Latest VoltMap APK](https://github.com/microponky-lgtm/VoltMap/releases/latest)** and grab `VoltMap-v*.apk`.
 2. **Install on Phone:** Tap the downloaded `.apk` to install (allow *Install unknown apps* if prompted).
 3. **Enable Android Auto *(optional)*:** Install or repatch VoltMap through **KingInstaller** so Android Auto displays it on your car's infotainment screen.
 4. **Background Update Alerts *(recommended)*:** In Android **App Info → Battery usage**, allow **Background activity** so VoltMap notifies you automatically when a new release drops.
