@@ -1,13 +1,13 @@
-[docs/screenshots/00-voltmap-banner.png]
+![VoltMap India Banner](docs/screenshots/00-voltmap-banner.png)
 
 # ⚡ VoltMap India
 
 **Live Multi-Network EV Charger Radar, Highway Trip Planner, Floating Driving HUD & Native Android Auto Cockpit**
 
-[[https://img.shields.io/badge/Live_Web_App-voltmap--9lt.pages.dev-0ea5e9?style=for-the-badge]](https://voltmap-9lt.pages.dev)
-[[https://img.shields.io/github/v/release/microponky-lgtm/VoltMap?style=for-the-badge&color=10b981&label=Download_APK]](https://github.com/microponky-lgtm/VoltMap/releases/latest)
-[[https://img.shields.io/badge/Android_Auto-Native_30fps_Cockpit-3ddc84?style=for-the-badge&logo=androidauto&logoColor=black]](#4-floating-driving-hud--android-auto-cockpit)
-[[https://img.shields.io/badge/100%25_Free-Zero_Login_%C2%B7_Zero_Ads-f59e0b?style=for-the-badge]](#coverage--honest-limitations)
+[![Live Web App](https://img.shields.io/badge/Live_Web_App-voltmap--9lt.pages.dev-0ea5e9?style=for-the-badge)](https://voltmap-9lt.pages.dev)
+[![Android APK](https://img.shields.io/github/v/release/microponky-lgtm/VoltMap?style=for-the-badge&color=10b981&label=Download_APK)](https://github.com/microponky-lgtm/VoltMap/releases/latest)
+[![Android Auto](https://img.shields.io/badge/Android_Auto-Native_30fps_Cockpit-3ddc84?style=for-the-badge&logo=androidauto&logoColor=black)](#4-floating-driving-hud--android-auto-cockpit)
+[![100% Free](https://img.shields.io/badge/100%25_Free-Zero_Login_%C2%B7_Zero_Ads-f59e0b?style=for-the-badge)](#coverage--honest-limitations)
 
 [Open Web App](https://voltmap-9lt.pages.dev) · [Download Latest APK](https://github.com/microponky-lgtm/VoltMap/releases/latest) · [Features](#key-features) · [Why VoltMap](#what-makes-voltmap-unique) · [Screenshots](#screenshots) · [Install](#quick-install) · [Disclaimer](#privacy--disclaimer)
 
@@ -68,7 +68,8 @@ Indian EV drivers normally juggle **5+ separate CPO apps** just to check whether
 VoltMap is an independent project built with **limited investment** using the best free and publicly available resources — keeping it **100% free forever** for India's EV community.
 
 - **Supported Networks**: Live gun availability, kW speeds, and tariffs across **3 core live networks** — **Statiq**, **Tata Power EZ Charge**, and **Zeon Charging** — plus all **roaming partner CPOs** visible through them (including **GLIDA**, **BPCL**, **ChargeZone**, **EarthtronEV**, **Statiq × TATA.ev**, and more).
-- **Honest Limitation**: Smaller standalone CPOs that are not integrated with these networks are not listed yet. For independent local networks, please continue checking their dedicated apps alongside VoltMap.
+- **Tata Power EZ Charge Tariffs (Estimated `*`, Not Live)**: While Tata Power EZ Charge **gun availability & status are live**, Tata Power does not publish live per-station pricing publicly without login. VoltMap displays **estimated GST-inclusive rates marked with `*`** for quick comparison — always check the official Tata Power EZ Charge app for the exact live tariff before plugging in.
+- **Standalone Networks**: Smaller independent CPOs that are not integrated with these networks are not listed yet. For independent local networks, please continue checking their dedicated apps alongside VoltMap.
 
 ---
 
@@ -78,18 +79,18 @@ VoltMap is an independent project built with **limited investment** using the be
 > Screenshots below automatically render as soon as the matching PNG files are added to `docs/screenshots/`.
 
 ### Android Auto Cockpit (Car Infotainment)
-[docs/screenshots/01-android-auto-cockpit.png]
+![VoltMap Android Auto Cockpit](docs/screenshots/01-android-auto-cockpit.png)
 *Native 30fps EV charger radar on the car screen with live pins, heading cone, Google Maps ETA coexistence, and 1-tap Navigate / Backup Free controls.*
 
 ### Live Charger Radar & Highway Trip Planner
 | Live Multi-Network Map | Elevation-Aware Highway Trip Planner |
 | :---: | :---: |
-| [docs/screenshots/02-web-live-map.png] | [docs/screenshots/03-trip-planner.png] |
+| ![Live Multi-Network Map](docs/screenshots/02-web-live-map.png) | ![Highway Trip Planner](docs/screenshots/03-trip-planner.png) |
 
 ### Live Charger Analytics & Phone HUD Vault
 | Hourly Analytics & Ghost Detection | Phone HUD & Saved Trips Vault |
 | :---: | :---: |
-| [docs/screenshots/04-charger-analytics.png] | [docs/screenshots/05-phone-hud-vault.png] |
+| ![Charger Analytics](docs/screenshots/04-charger-analytics.png) | ![Phone HUD & Saved Trips Vault](docs/screenshots/05-phone-hud-vault.png) |
 
 ---
 
@@ -114,7 +115,7 @@ VoltMap is an independent project built with **limited investment** using the be
 
 > [!IMPORTANT]
 > - **Independent Community Project**: VoltMap is an independent, non-commercial tool built for Indian EV drivers. It is **not affiliated with, endorsed by, or officially partnered with** Statiq, Tata Power EZ Charge, Zeon Charging, Google, or any charging network operator. All brand names and trademarks belong to their respective owners.
-> - **Live Data Accuracy**: Charger availability, connector power (`kW`), and tariffs (`₹/kWh`) are displayed as reported by public network feeds and may occasionally lag or differ at the physical station. Always verify final pricing and charger status on the official CPO app before initiating a charging session.
+> - **Live Data & Estimated Pricing**: Charger availability, connector power (`kW`), and tariffs (`₹/kWh`) are displayed as reported by public network feeds and may occasionally lag or differ at the physical station. **Tata Power EZ Charge rates are estimated (`*`) and not live.** Always verify final pricing and charger status on the official CPO app before starting a session.
 > - **Road Safety**: Always prioritize safe driving and obey local traffic laws. Configure filters, trip routes, and Saved Trips while parked — never interact with your phone screen while driving.
 > - **Privacy First**: VoltMap requires **no account, no login, and no personal profile**. GPS location is used strictly on-device and to find nearby public charging stations.
 
